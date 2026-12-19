@@ -20,7 +20,7 @@
 
 ## static_review.json
 
-Phase 0 の静的レビュー結果。`<workspace>/static_review.json` に配置。スキルを実行せず、ファイルだけを読んで判定した結果を記録する。判定基準は [static-review.md](static-review.md) 参照。
+Phase 0 の静的レビュー結果。`<workspace>/static_review.json` に配置。スキルを実行せず、ファイルだけを読んで判定した結果を記録する。判定基準は Phase 0 の指示から読む。
 
 ```json
 {
@@ -54,7 +54,7 @@ Phase 0 の静的レビュー結果。`<workspace>/static_review.json` に配置
   },
   "leanness": {
     "emphasis_word_count": 12,
-    "total_estimated_lines_removable": 38,
+    "total_estimated_lines_removable": 14,
     "findings": [
       {
         "id": "duplication",
@@ -73,7 +73,7 @@ Phase 0 の静的レビュー結果。`<workspace>/static_review.json` に配置
     "high": 1,
     "medium": 1,
     "low": 0,
-    "verdict": "needs_changes",
+    "verdict": "blocking",
     "recommended_next": ["argument-hint の削除", "L120-134 の重複削除を iteration-1 のテーマにする"]
   }
 }
