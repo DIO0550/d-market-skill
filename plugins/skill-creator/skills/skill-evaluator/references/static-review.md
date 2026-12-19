@@ -105,7 +105,7 @@ Unexpected key(s) in SKILL.md frontmatter: argument-hint. Allowed properties are
 **適合（規約違反 — 直す必要がある）**
 
 1. 未知のフィールドが無いか（`version` `author` `tags` `category` などは**フロントマターではなく `plugin.json` 側**のフィールド。SKILL.md に書いても効かない）
-2. 配布先が claude.ai / Skills API / `package_skill.py` を含むなら、spec 外フィールドが無いか
+2. 配布先が claude.ai / Skills API / `package_skill.py` を含むなら、spec 外フィールドが無いか。claude.ai 互換配布では [name と description の制約](description-guide.md) も検査する
 3. `metadata` がマップになっているか（文字列・配列は破棄される）
 4. `compatibility` が500文字以内か
 5. プラグインスキルで `name` とディレクトリ名が食い違っていないか（食い違うとコマンド名が変わる。意図的なら可）

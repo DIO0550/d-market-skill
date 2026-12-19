@@ -1,6 +1,6 @@
 {
   "name": "skill-creator",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "Agent Skill の設計・作成・パッケージング（skill-authoring-guide）、既存の指示の短縮・整理・分割（refactor-skill）、静的レビュー・評価・ベンチマーク・反復改善（skill-evaluator）を支援する。",
   "author": {
     "name": "DIO0550"
